@@ -1,70 +1,87 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=beastcodes27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200498277%3Fu%3D08e9779498df9aba1bc092eaaad9cff3f975c979%26v%3D4" alt="beastcodes27 hero visual" />
-</p>
+<div align="center">
 
-<p align="center"><b>BEASTCODES</b> · Frontend or full-stack engineer<br/><sub>Hey, I'm BeastCodes — a passionate developer focused on building clean, modern and scalable web applications. @DevConnect-TZ</sub></p>
+<img src="https://github.com/beastcodes27.png?size=240" width="120" alt="BeastCodes profile photo" />
 
-<p align="center"><a href="https://github.com/beastcodes27">GitHub</a> · <a href="https://Beastcodesmm.com">Website</a></p>
+# BEASTCODES
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
+**Full-stack developer, web and mobile. Tanzania.**
+
+I build web and mobile apps for people and businesses in Tanzania,<br/>
+from WiFi billing and mobile payments to school results systems.
+
+<a href="https://Beastcodesmm.com"><img src="https://img.shields.io/badge/Website-2438C9?style=for-the-badge" alt="Website" /></a>
+<a href="https://github.com/DevConnect-TZ"><img src="https://img.shields.io/badge/DevConnect_TZ-141C17?style=for-the-badge" alt="DevConnect TZ" /></a>
+<a href="https://github.com/beastcodes27?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-141C17?style=for-the-badge" alt="All repositories" /></a>
+
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=beastcodes27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200498277%3Fu%3D08e9779498df9aba1bc092eaaad9cff3f975c979%26v%3D4" alt="beastcodes27 projects visual" />
-</p>
+## Top projects
 
-- [wifi-billing](https://github.com/beastcodes27/wifi-billing) · ★ 1
-- [superbet-front](https://github.com/beastcodes27/superbet-front) · ★ 1
-- [CASH_ODDS-backend](https://github.com/beastcodes27/CASH_ODDS-backend) · ★ 1
-- [dev-portifolio](https://github.com/beastcodes27/dev-portifolio) · ★ 1
-- [ShuleReport](https://github.com/beastcodes27/ShuleReport) · ★ 1
-- [CASH_ODDS](https://github.com/beastcodes27/CASH_ODDS) · ★ 1
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="right">Commits</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/beastcodes27/superbet-front"><b>Superbet</b></a><br/>
+      Mobile app that uses Gemini to analyse upcoming sports fixtures.<br/>
+      <sub>React Native, Expo</sub>
+    </td>
+    <td align="right"><img src="https://img.shields.io/github/commit-activity/t/beastcodes27/superbet-front?label=total&style=flat-square&color=2438C9&labelColor=141C17" alt="Superbet commits" /></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/beastcodes27/CASH_ODDS"><b>Cash Odds</b></a> (<a href="https://github.com/beastcodes27/CASH_ODDS-backend">backend</a>)<br/>
+      Sports tips app with VIP plans, tipster profiles and mobile money payments.<br/>
+      <sub>React Native, Expo, Laravel</sub>
+    </td>
+    <td align="right">
+      <img src="https://img.shields.io/github/commit-activity/t/beastcodes27/CASH_ODDS?label=app&style=flat-square&color=2438C9&labelColor=141C17" alt="Cash Odds app commits" /><br/>
+      <img src="https://img.shields.io/github/commit-activity/t/beastcodes27/CASH_ODDS-backend?label=backend&style=flat-square&color=2438C9&labelColor=141C17" alt="Cash Odds backend commits" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/beastcodes27/wifi-billing"><b>WiFi Billing</b></a><br/>
+      Hotspot billing with a captive portal, vouchers, mobile payments and MikroTik sync.<br/>
+      <sub>Laravel, Tailwind CSS, RouterOS</sub>
+    </td>
+    <td align="right"><img src="https://img.shields.io/github/commit-activity/t/beastcodes27/wifi-billing?label=total&style=flat-square&color=2438C9&labelColor=141C17" alt="WiFi Billing commits" /></td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/beastcodes27/ShuleReport"><b>ShuleReport</b></a><br/>
+      School results system: mark entry, NECTA grading, promotions and exports.<br/>
+      <sub>Laravel, PHP</sub>
+    </td>
+    <td align="right"><img src="https://img.shields.io/github/commit-activity/t/beastcodes27/ShuleReport?label=total&style=flat-square&color=2438C9&labelColor=141C17" alt="ShuleReport commits" /></td>
+  </tr>
+</table>
 
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=beastcodes27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200498277%3Fu%3D08e9779498df9aba1bc092eaaad9cff3f975c979%26v%3D4" alt="beastcodes27 stack visual" />
-</p>
+## Streak
 
-</details>
+<img src="https://streak-stats.demolab.com/?user=beastcodes27&hide_border=true&border_radius=10&background=9FE3BC&stroke=141C17&ring=2438C9&fire=2438C9&currStreakNum=141C17&sideNums=141C17&currStreakLabel=2438C9&sideLabels=141C17&dates=36423A" alt="Total contributions, current streak and longest streak" />
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>31</b> public repositories, <b>19</b> stars, <b>1,676</b> contributions in the last year, a longest streak of <b>29</b> days and <b>3</b> followers.
+## Activity
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=beastcodes27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200498277%3Fu%3D08e9779498df9aba1bc092eaaad9cff3f975c979%26v%3D4" alt="beastcodes27 stats visual" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=beastcodes27&bg_color=9FE3BC&color=141C17&line=2438C9&point=141C17&area=true&area_color=2438C9&hide_border=true&radius=10&custom_title=Contributions%20in%20the%20last%2031%20days" width="100%" alt="Contribution graph for the last 31 days" />
 
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=beastcodes27&theme=neon" alt="beastcodes27 contribution activity" />
-</p>
+## What I work with
 
-</details>
+**Web:** Laravel, PHP, React, Next.js, Tailwind CSS<br/>
+**Mobile:** React Native, Expo, Flutter<br/>
+**Data and servers:** MySQL, Redis, Nginx, AWS<br/>
+**Payments and SMS:** M-Pesa, Tigopesa, Airtel Money, Beem, NextSMS, Africa's Talking
 
-<details>
-<summary><b>👋 Say hello</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=beastcodes27&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F200498277%3Fu%3D08e9779498df9aba1bc092eaaad9cff3f975c979%26v%3D4" alt="beastcodes27 social visual" />
-</p>
+**Have a project in mind?** [Get in touch through my website](https://Beastcodesmm.com)
 
-</details>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=beastcodes27&" alt="beastcodes27" /></p>
-
-
-<p align="center"><sub>BEASTCODES · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+</div>
